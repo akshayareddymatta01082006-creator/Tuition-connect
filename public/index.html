@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuition Connect — Parent &amp; Tutor Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0">
+        <div class="brand-logo">TC</div>
+        <div>
+          <div class="brand-name">Tuition Connect</div>
+          <div class="brand-sub">Local Home Tuition Discovery &amp; Direct Connect</div>
+        </div>
+      </div>
+
+      <nav class="topbar-actions" id="topbarActions">
+        <!-- Populated dynamically by app.js -->
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content" id="appRoot">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <!-- Modal Container -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-card" id="modalCard" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal</h3>
+        <button class="icon-btn" id="modalCloseBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

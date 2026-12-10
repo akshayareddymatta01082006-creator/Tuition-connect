@@ -1,0 +1,267 @@
+{
+  "idCounter": 115,
+  "users": [
+    {
+      "id": "usr_101",
+      "role": "ADMIN",
+      "name": "Platform Admin",
+      "phone": "9000000000",
+      "email": "admin@tuitionconnect.local",
+      "passwordHash": "3890508eb19ef0ef399731834705639e48cd4b2e1f454b093a21b49ca918112d",
+      "location": "Central Hub, Hyderabad",
+      "city": "Hyderabad",
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_102",
+      "role": "USER",
+      "name": "Priya Sharma",
+      "phone": "9876543210",
+      "email": "priya.sharma@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Madhapur",
+      "city": "Hyderabad",
+      "address": "Plot 42, Ayyappa Society, Madhapur, Hyderabad",
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_103",
+      "role": "USER",
+      "name": "Rajesh Verma",
+      "phone": "9876543211",
+      "email": "rajesh.verma@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Kukatpally",
+      "city": "Hyderabad",
+      "address": "Flat 304, KPHB Phase 3, Kukatpally, Hyderabad",
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_104",
+      "role": "USER",
+      "name": "Lakshmi Nair",
+      "phone": "9876543212",
+      "email": "lakshmi.nair@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Gachibowli",
+      "city": "Hyderabad",
+      "address": "Tower B-702, My Home Vihanga, Gachibowli, Hyderabad",
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_105",
+      "role": "TUTOR",
+      "name": "Anil Kumar",
+      "phone": "9123456780",
+      "email": "anil.tutor@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Kondapur",
+      "city": "Hyderabad",
+      "qualifications": "B.Tech (NIT Warangal), 4 yrs CBSE/ICSE coaching",
+      "subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "experienceYears": 4,
+      "bio": "Specialized in Class 9-12 Maths & Physics with structured weekly tests.",
+      "travelLocations": [
+        "Madhapur",
+        "Kondapur",
+        "Hitech City",
+        "Gachibowli"
+      ],
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_106",
+      "role": "TUTOR",
+      "name": "Sneha Reddy",
+      "phone": "9123456781",
+      "email": "sneha.tutor@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Miyapur",
+      "city": "Hyderabad",
+      "qualifications": "M.Sc Chemistry, B.Ed",
+      "subjects": [
+        "Science",
+        "Chemistry",
+        "Biology"
+      ],
+      "experienceYears": 3,
+      "bio": "Patient and concept-first approach for Classes 6-10 and Intermediate.",
+      "travelLocations": [
+        "Kukatpally",
+        "Miyapur",
+        "Nizampet"
+      ],
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "usr_107",
+      "role": "TUTOR",
+      "name": "Vikram Joshi",
+      "phone": "9123456782",
+      "email": "vikram.tutor@example.com",
+      "passwordHash": "84a5cb65dacd8ccb7049f181f762bfe54c1a006d4598ec2ab960c81fadb469e5",
+      "location": "Jubilee Hills",
+      "city": "Hyderabad",
+      "qualifications": "M.A. English, Certified School Tutor",
+      "subjects": [
+        "English",
+        "Social Studies",
+        "Mathematics"
+      ],
+      "experienceYears": 5,
+      "bio": "Helping CBSE/ICSE students excel in English, Social, and foundational Maths.",
+      "travelLocations": [
+        "Madhapur",
+        "Jubilee Hills",
+        "Banjara Hills",
+        "Gachibowli"
+      ],
+      "active": true,
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    }
+  ],
+  "tuitions": [
+    {
+      "id": "tui_108",
+      "userId": "usr_102",
+      "studentName": "Aarav Sharma",
+      "studentClass": "Class 10 (CBSE)",
+      "subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "monthlySalary": 6000,
+      "location": "Madhapur",
+      "city": "Hyderabad",
+      "address": "Plot 42, Ayyappa Society, Madhapur, Hyderabad",
+      "preferredTime": "5:30 PM - 7:00 PM",
+      "mode": "Home Tuition",
+      "daysPerWeek": 5,
+      "notes": "Board exam preparation. Need conceptual clarity and regular mock tests.",
+      "status": "OPEN",
+      "acceptedTutorId": "",
+      "acceptedRequestId": "",
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "tui_109",
+      "userId": "usr_103",
+      "studentName": "Diya Verma",
+      "studentClass": "Class 8 (ICSE)",
+      "subjects": [
+        "Science",
+        "Mathematics",
+        "English"
+      ],
+      "monthlySalary": 4500,
+      "location": "Kukatpally",
+      "city": "Hyderabad",
+      "address": "Flat 304, KPHB Phase 3, Kukatpally, Hyderabad",
+      "preferredTime": "6:00 PM - 7:30 PM",
+      "mode": "Home Tuition",
+      "daysPerWeek": 5,
+      "notes": "Looking for a friendly tutor who can help with daily homework and science concepts.",
+      "status": "OPEN",
+      "acceptedTutorId": "",
+      "acceptedRequestId": "",
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "tui_110",
+      "userId": "usr_104",
+      "studentName": "Rohan Nair",
+      "studentClass": "Class 12 (MPC)",
+      "subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "monthlySalary": 8000,
+      "location": "Gachibowli",
+      "city": "Hyderabad",
+      "address": "Tower B-702, My Home Vihanga, Gachibowli, Hyderabad",
+      "preferredTime": "4:30 PM - 6:00 PM",
+      "mode": "Home Tuition",
+      "daysPerWeek": 6,
+      "notes": "JEE Mains + Board level preparation.",
+      "status": "MATCHED",
+      "acceptedTutorId": "usr_105",
+      "acceptedRequestId": "req_113",
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    },
+    {
+      "id": "tui_111",
+      "userId": "usr_102",
+      "studentName": "Ananya Sharma",
+      "studentClass": "Class 6 (CBSE)",
+      "subjects": [
+        "English",
+        "Mathematics"
+      ],
+      "monthlySalary": 4000,
+      "location": "Kondapur",
+      "city": "Hyderabad",
+      "address": "Near Botanical Garden Road, Kondapur, Hyderabad",
+      "preferredTime": "4:00 PM - 5:15 PM",
+      "mode": "Home Tuition",
+      "daysPerWeek": 5,
+      "notes": "Looking for strong foundation in English grammar and Maths.",
+      "status": "OPEN",
+      "acceptedTutorId": "",
+      "acceptedRequestId": "",
+      "createdAt": "2026-12-10T12:46:43.730Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_112",
+      "tuitionId": "tui_108",
+      "tutorId": "usr_107",
+      "userId": "usr_102",
+      "message": "Hi Priya, I teach CBSE Class 10 Maths around Madhapur and can start immediately at 5:30 PM.",
+      "status": "PENDING",
+      "createdAt": "2026-12-10T12:46:43.730Z",
+      "respondedAt": ""
+    },
+    {
+      "id": "req_113",
+      "tuitionId": "tui_110",
+      "tutorId": "usr_105",
+      "userId": "usr_104",
+      "message": "Hello Lakshmi, I have 4 years experience teaching Class 12 MPC & JEE Physics/Maths near Gachibowli.",
+      "status": "ACCEPTED",
+      "createdAt": "2026-12-10T12:46:43.730Z",
+      "respondedAt": "2026-12-10T12:46:43.730Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_115",
+      "userId": "usr_105",
+      "title": "Request Accepted — Mobile Unlocked",
+      "message": "Lakshmi Nair accepted your request for Class 12 (MPC) in Gachibowli. Phone: 9876543212",
+      "type": "REQUEST_ACCEPTED",
+      "relatedId": "req_113",
+      "read": false,
+      "createdAt": "2026-12-10T12:46:43.816Z"
+    },
+    {
+      "id": "ntf_114",
+      "userId": "usr_102",
+      "title": "New Tutor Request",
+      "message": "Vikram Joshi requested to teach Aarav Sharma (Class 10 (CBSE)) in Madhapur.",
+      "type": "REQUEST_RECEIVED",
+      "relatedId": "req_112",
+      "read": false,
+      "createdAt": "2026-12-10T12:46:43.816Z"
+    }
+  ]
+}
